@@ -1,0 +1,194 @@
+
+@import "tailwindcss";
+
+:root {
+  --wine: #651b32;
+  --wine-dark: #421020;
+  --gold: #c9a45c;
+  --white: #ffffff;
+  --background: #f7f6f4;
+  --text: #252525;
+  --muted: #777777;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.container {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid #e9e5e5;
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--wine);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: #444;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--wine);
+}
+
+.hero {
+  background: var(--wine-dark);
+  color: var(--white);
+  padding: 75px 0;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.15;
+  max-width: 650px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: #eadde1;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.gold-line {
+  width: 55px;
+  height: 4px;
+  background: var(--gold);
+  margin-bottom: 22px;
+}
+
+.section {
+  padding: 55px 0;
+}
+
+.section-title {
+  color: var(--wine);
+  font-size: 27px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid #e9e5e5;
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--white);
+  border: 1px solid #e9e5e5;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th {
+  background: var(--wine);
+  color: var(--white);
+  text-align: left;
+  padding: 14px;
+  font-size: 13px;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eeeeee;
+  font-size: 14px;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background: #faf6f7;
+}
+
+.button-primary {
+  background: var(--wine);
+  color: var(--white);
+  border: none;
+  border-radius: 5px;
+  padding: 12px 20px;
+  font-weight: 600;
+}
+
+.button-primary:hover {
+  background: var(--wine-dark);
+}
+
+.site-footer {
+  background: var(--wine-dark);
+  color: #eadde1;
+  padding: 25px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    padding: 18px 0;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .section {
+    padding: 38px 0;
+  }
+}
